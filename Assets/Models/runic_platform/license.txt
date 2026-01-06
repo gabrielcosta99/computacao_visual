@@ -1,0 +1,11 @@
+Model Information:
+* title:	Runic platform
+* source:	https://sketchfab.com/3d-models/runic-platform-b9375fd7c219471ab34c7813fdec42b8
+* author:	Rookster (https://sketchfab.com/Rookster)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Runic platform" (https://sketchfab.com/3d-models/runic-platform-b9375fd7c219471ab34c7813fdec42b8) by Rookster (https://sketchfab.com/Rookster) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
